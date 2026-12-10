@@ -65,9 +65,9 @@ META_CLICK_EXCLUDED: set[str] = set()
 
 META_NOTICE_HTML = (
     '    <p class="track-page-notice" id="metaNotice" hidden>'
-    "Meta広告からこのページを開いた場合、配信先ボタンの利用状況をMetaに送信し、"
-    "広告効果の測定や配信の改善に利用します。"
-    '<a href="../privacy.html#meta">送信する情報・停止方法</a></p>\n'
+    "If you opened this page from a Meta ad, clicks on the streaming buttons are sent to Meta "
+    "to measure and improve our ads. "
+    '<a href="../privacy.html#meta">What is sent and how to stop it</a></p>\n'
 )
 META_SCRIPT_HTML = '<script src="../js/meta-click.js"></script>\n'
 
@@ -86,35 +86,35 @@ SERVICES = [
     {
         "slug": "apple_music",
         "key": "appleMusic",
-        "label": "Apple Musicで聴く",
+        "label": "Listen on Apple Music",
         "css": "apple",
         "icon": '<path d="M17.05 12.5c-.03-2.6 2.13-3.85 2.23-3.92-1.22-1.78-3.11-2.02-3.78-2.05-1.6-.16-3.13.95-3.95.95-.82 0-2.08-.93-3.43-.9-1.76.03-3.4 1.03-4.3 2.6-1.84 3.2-.47 7.92 1.32 10.51.87 1.27 1.92 2.7 3.3 2.65 1.33-.05 1.83-.86 3.43-.86 1.6 0 2.05.86 3.44.83 1.42-.02 2.32-1.29 3.19-2.56.99-1.45 1.4-2.86 1.42-2.93-.03-.02-2.74-1.05-2.77-4.32zM14.6 4.9c.73-.88 1.22-2.1 1.09-3.32-1.05.04-2.33.7-3.08 1.58-.68.78-1.27 2.03-1.11 3.22 1.16.09 2.36-.59 3.1-1.48z"/>',
     },
     {
         "slug": "spotify",
         "key": "spotify",
-        "label": "Spotifyで聴く",
+        "label": "Listen on Spotify",
         "css": "spotify",
         "icon": '<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.6.6 0 0 1-.83.2c-2.27-1.39-5.13-1.7-8.5-.93a.6.6 0 1 1-.27-1.17c3.69-.84 6.86-.48 9.4 1.07.29.18.38.55.2.83zm1.22-2.72a.75.75 0 0 1-1.03.25c-2.6-1.6-6.56-2.06-9.63-1.13a.75.75 0 1 1-.44-1.44c3.51-1.06 7.87-.55 10.85 1.29.36.22.47.68.25 1.03zm.1-2.83c-3.12-1.85-8.27-2.02-11.25-1.12a.9.9 0 1 1-.52-1.72c3.42-1.03 9.1-.83 12.68 1.28a.9.9 0 1 1-.91 1.56z"/>',
     },
     {
         "slug": "youtube_music_key",
         "key": "youtubeMusic",
-        "label": "YouTube Musicで聴く",
+        "label": "Listen on YouTube Music",
         "css": "youtube",
         "icon": '<path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>',
     },
     {
         "slug": "line",
         "key": "lineMusic",
-        "label": "LINE MUSICで聴く",
+        "label": "Listen on LINE MUSIC",
         "css": "line",
         "icon": '<path d="M12 2C6.48 2 2 5.58 2 10c0 3.96 3.58 7.27 8.42 7.9.33.07.77.22.88.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1 .87.55s5.78-3.4 7.89-5.83C21.3 12.6 22 11.37 22 10c0-4.42-4.48-8-10-8zm-3.6 10.4H6.2a.4.4 0 0 1-.4-.4V7.6a.6.6 0 0 1 1.2 0v3.6h1.4a.6.6 0 0 1 0 1.2zm2.2-.6a.6.6 0 0 1-1.2 0V7.6a.6.6 0 0 1 1.2 0v4.2zm5.4 0a.6.6 0 0 1-1.03.42l-2.17-2.7v2.28a.6.6 0 0 1-1.2 0V7.6a.6.6 0 0 1 1.03-.42l2.17 2.7V7.6a.6.6 0 0 1 1.2 0v4.2zm3.6 0a.6.6 0 0 1-.6.6h-1.8a.4.4 0 0 1-.4-.4V7.6a.6.6 0 0 1 1.2 0v3.6h1a.6.6 0 0 1 .6.6z"/>',
     },
     {
         "slug": "amazon_music_unlimited",
         "key": "amazonMusic",
-        "label": "Amazon Musicで聴く",
+        "label": "Listen on Amazon Music",
         "css": "amazon",
         "icon": '<path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/>',
     },
@@ -232,7 +232,11 @@ def scrape_from_next_data(html: str) -> list[dict] | None:
         seen_hash.add(h)
 
         # 客演作品は "Only Me (feat. Honey Loop)" のような feat. つきの名前を優先する
-        title = release.get("nameJaFeatured") or release.get("nameJa") or release.get("nameEn")
+        # 英語サイトなので、英語名があれば英語名を使う
+        title = (
+            release.get("nameEnFeatured") or release.get("nameJaFeatured")
+            or release.get("nameEn") or release.get("nameJa")
+        )
         release_date = release.get("releaseDate")
         artwork = release_artwork_url(release)
 
@@ -249,7 +253,7 @@ def scrape_from_next_data(html: str) -> list[dict] | None:
                 "hash": h,
                 "title": title,
                 "releaseDate": release_date,
-                "linkUrl": f"{url}?lang=ja",
+                "linkUrl": f"{url}?lang=en",
                 "artworkUrl": artwork,
                 "artist": release_artist(release),
                 "songs": release_songs(release),
@@ -263,7 +267,7 @@ def release_artist(release: dict) -> str:
     客演作品(他アーティストの曲に参加)では相手の名前になる。"""
     names = []
     for a in release.get("artists") or []:
-        name = a.get("nameJa") or a.get("nameEn")
+        name = a.get("nameEn") or a.get("nameJa")
         if a.get("role") == "primary" and name and name not in names:
             names.append(name)
     return " & ".join(names) or ARTIST_NAME
@@ -273,7 +277,7 @@ def release_songs(release: dict) -> list[str]:
     """リリースの収録曲名(収録順)。"""
     songs = []
     for song in release.get("songs") or []:
-        name = song.get("nameJa") or song.get("nameEn")
+        name = song.get("nameEn") or song.get("nameJa")
         if name:
             songs.append(name)
     return songs
@@ -341,7 +345,7 @@ def scrape_current_tracks_regex(html: str) -> list[dict]:
                 "hash": h,
                 "title": title,
                 "releaseDate": release_date,
-                "linkUrl": f"{url}?lang=ja",
+                "linkUrl": f"{url}?lang=en",
                 "artworkUrl": artwork,
             }
         )
@@ -550,7 +554,7 @@ def format_meta(track: dict) -> str:
     d = date.fromisoformat(track["releaseDate"])
     meta = d.strftime("%Y.%m.%d")
     if d > date.today():
-        meta += " 配信予定"
+        meta += " · Coming soon"
     return meta
 
 
@@ -563,7 +567,7 @@ def render_track_li(track: dict, is_new: bool) -> str:
     return (
         f'        <li class="{cls}">\n'
         f'          <a href="{href}">\n'
-        f'            <div class="track-art"><img src="{track["jacket"]}" alt="{title_escaped} ジャケット" loading="lazy"></div>\n'
+        f'            <div class="track-art"><img src="{track["jacket"]}" alt="{title_escaped} cover art" loading="lazy"></div>\n'
         f'            <div class="track-info">\n'
         f'              <span class="track-name">{title_escaped}</span>\n'
         f'              <span class="track-meta">{format_meta(track)}</span>\n'
@@ -609,7 +613,7 @@ def update_index_html(tracks: list[dict]) -> None:
     html = re.sub(r'(data-target=")[^"]*(")', lambda m: m.group(1) + target_iso + m.group(2), html)
     html = re.sub(
         r'<img src="[^"]*" alt="[^"]*" class="release-art" id="releaseArt">',
-        lambda m: f'<img src="{latest["jacket"]}" alt="{title_escaped} ジャケット" class="release-art" id="releaseArt">',
+        lambda m: f'<img src="{latest["jacket"]}" alt="{title_escaped} cover art" class="release-art" id="releaseArt">',
         html,
     )
     # 「この作品を聴く」ボタンのリンク先を最新作のページにする
@@ -688,12 +692,12 @@ def update_analytics_only_pages() -> None:
 
 
 TRACK_PAGE_TEMPLATE = """<!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} | Honey Loop Official Site</title>
-<meta name="description" content="{artist}「{title}」の配信ページ。Spotify・Apple Music・YouTube Musicなど各配信サービスはこちらから。">
+<meta name="description" content="Listen to “{title}” by {artist} on Spotify, Apple Music, YouTube Music and more.">
 <meta property="og:title" content="{title} | {artist}">
 <meta property="og:type" content="music.album">
 <meta property="og:image" content="{site_url}{jacket}">
@@ -701,7 +705,7 @@ TRACK_PAGE_TEMPLATE = """<!DOCTYPE html>
 <link rel="icon" href="../images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 {analytics}
 </head>
@@ -717,7 +721,7 @@ TRACK_PAGE_TEMPLATE = """<!DOCTYPE html>
   <section class="track-page-header">
     <div class="section-inner">
       <div class="track-page-art-wrap">
-        <img src="../{jacket}" alt="{title} ジャケット" class="track-page-art">
+        <img src="../{jacket}" alt="{title} cover art" class="track-page-art">
       </div>
       <h1 class="track-page-title">{title}</h1>
       <p class="track-page-artist">{artist}</p>
@@ -728,7 +732,7 @@ TRACK_PAGE_TEMPLATE = """<!DOCTYPE html>
   <div class="track-page-buttons"{meta_attrs}>
 {buttons_html}
     <a class="track-page-btn track-page-btn-more" href="{link_url}" target="_blank" rel="noopener">
-      その他の配信サービスはこちら
+      More streaming services
     </a>
 {meta_notice}  </div>
 </main>
@@ -742,7 +746,7 @@ TRACK_PAGE_TEMPLATE = """<!DOCTYPE html>
       <a href="https://music.apple.com/jp/artist/honey-loop/6831043658" target="_blank" rel="noopener">Apple Music</a>
       <a href="https://open.spotify.com/artist/4LEMblTXMm1xQ1sGCtHnZ8" target="_blank" rel="noopener">Spotify</a>
     </div>
-    <p class="footer-links"><a href="../privacy.html">プライバシー・外部送信について</a></p>
+    <p class="footer-links"><a href="../privacy.html">Privacy &amp; data sharing</a></p>
     <p class="footer-copy">&copy; <span id="year"></span> Honey Loop. All rights reserved.</p>
   </div>
 </footer>
@@ -759,7 +763,7 @@ def render_songs(track: dict) -> str:
     if len(songs) < 2:
         return ""
     items = "\n".join(f"    <li>{escape_html(name)}</li>" for name in songs)
-    return f'\n  <ol class="track-page-songs" aria-label="収録曲">\n{items}\n  </ol>\n'
+    return f'\n  <ol class="track-page-songs" aria-label="Track list">\n{items}\n  </ol>\n'
 
 
 def render_service_buttons(track: dict) -> str:

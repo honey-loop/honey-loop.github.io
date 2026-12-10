@@ -281,22 +281,22 @@
       var stopped = readOptOut();
       if (stopped === null) {
         status.textContent =
-          "このブラウザでは設定を保存できません。そのため、このブラウザからMetaへの送信は行われません。";
+          "This browser cannot save the setting, so nothing is sent to Meta from this browser.";
         button.hidden = true;
         return;
       }
       button.hidden = false;
       status.textContent = stopped
-        ? "現在の設定：このブラウザからMetaへの送信を停止しています。"
-        : "現在の設定：停止していません。";
-      button.textContent = stopped ? "停止を解除する" : "このブラウザでMetaへの送信を停止する";
+        ? "Current setting: sending to Meta is stopped in this browser."
+        : "Current setting: not stopped.";
+      button.textContent = stopped ? "Resume sending" : "Stop sending to Meta in this browser";
       button.setAttribute("aria-pressed", stopped ? "true" : "false");
     }
 
     button.addEventListener("click", function () {
       var next = readOptOut() !== true;
       if (!writeOptOut(next)) {
-        status.textContent = "設定を保存できませんでした。このブラウザからMetaへの送信は行われません。";
+        status.textContent = "The setting could not be saved. Nothing is sent to Meta from this browser.";
         return;
       }
       render();

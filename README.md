@@ -1,7 +1,7 @@
 # Honey Loop Official Site
 
 静的なアーティストサイト。`index.html`(トップ) / `music.html`(全作品一覧) / `music/*.html`(作品ごとのページ) /
-`css/style.css` / `js/main.js` で動作します。仕組みは Sirius Official Site と同じで、デザインだけが別です。
+`css/style.css` / `js/main.js` で動作します。海外向けのアーティストなので、サイトの表示はすべて英語です。仕組みは Sirius Official Site と同じで、デザインだけが別です。
 
 公開URL: https://sirius1264.github.io/honey-loop-official-site/
 
@@ -17,7 +17,7 @@
 
 ## デザインで使っているもの
 
-- フォント(Google Fonts、いずれも SIL Open Font License): Fraunces(見出し) / Zen Maru Gothic(本文) / Caveat(手書き風)
+- フォント(Google Fonts、いずれも SIL Open Font License): Fraunces(見出し) / Nunito(本文) / Caveat(手書き風)
 - Lenis(MIT、`js/vendor/lenis.min.js`): なめらかなスクロール
 - Rough Notation(MIT、`js/vendor/rough-notation.iife.js`): 見出しの手描き風の下線
 - 色・角丸・フォントは `css/style.css` の先頭の変数で管理しています

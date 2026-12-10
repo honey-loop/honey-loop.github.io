@@ -19,10 +19,9 @@
   --radius-lg: 32px;
   --radius-md: 18px;
   --nav-h: 56px;
-  --ff: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic UI",
-    "Noto Sans JP", sans-serif;
-  --ff-display: "Fraunces", "Zen Maru Gothic", serif;
-  --ff-hand: "Caveat", "Zen Maru Gothic", cursive;
+  --ff: "Nunito", "Hiragino Maru Gothic ProN", "Segoe UI", system-ui, sans-serif;
+  --ff-display: "Fraunces", Georgia, serif;
+  --ff-hand: "Caveat", cursive;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -32,7 +31,7 @@ body {
   color: var(--ink);
   font-family: var(--ff);
   font-weight: 500;
-  line-height: 1.8;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }

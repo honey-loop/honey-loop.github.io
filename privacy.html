@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>プライバシー・外部送信について | Honey Loop Official Site</title>
-<meta name="description" content="Honey Loop オフィシャルサイトが外部サービスへ送信する情報、送信先、利用目的、停止方法についての説明です。">
+<title>Privacy &amp; data sharing | Honey Loop Official Site</title>
+<meta name="description" content="What the Honey Loop official site sends to external services, who receives it, why, and how to stop it.">
 <meta name="theme-color" content="#fff5e6">
 <link rel="icon" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <!-- ANALYTICS:START (scripts/sync_tunecore.py の GA_MEASUREMENT_ID / METRICOOL_HASH から自動生成します) -->
 <!-- ANALYTICS:END -->
@@ -25,7 +25,7 @@
       <a href="index.html#profile">Profile</a>
       <a href="index.html#contact">Contact</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -36,91 +36,91 @@
   <section class="music-page-hero">
     <div class="section-inner">
       <p class="section-eyebrow">Privacy</p>
-      <h1 class="section-title">プライバシー・外部送信について</h1>
+      <h1 class="section-title">Privacy &amp; data sharing</h1>
     </div>
   </section>
 
   <section class="privacy-page">
     <div class="section-inner">
-      <a href="index.html#top" class="back-link">&larr; ホームに戻る</a>
-      <p class="privacy-lead">当サイトでは、ページの表示と広告効果の測定のために、以下の外部サービスへ情報を送信します。サービスごとに、送信する情報・送信先・利用目的・停止方法を記載します。</p>
+      <a href="index.html#top" class="back-link">&larr; Back to home</a>
+      <p class="privacy-lead">This site sends information to the external services below in order to display its pages and to measure the effect of ads. For each service, this page explains what is sent, who receives it, why, and how to stop it.</p>
 
       <!-- ===================== Google Fonts ===================== -->
       <div class="privacy-block" id="fonts">
-        <h2>Google Fonts（文字の表示）</h2>
-        <p class="privacy-scope">対象ページ：当サイトのすべてのページ</p>
-        <p>当サイトの文字を表示するために、Googleが提供するフォント配信サービスからフォントを読み込みます。</p>
+        <h2>Google Fonts (displaying text)</h2>
+        <p class="privacy-scope">Applies to: every page on this site</p>
+        <p>The fonts on this site are loaded from Google's font delivery service.</p>
         <dl>
-          <dt>送信される情報</dt>
-          <dd>フォントを読み込む通信に伴い、IPアドレス、ブラウザ・OSの情報、閲覧しているページのURL（参照元）がGoogleに送信されます。Googleの説明によると、この通信でCookieは使用されません。</dd>
-          <dt>送信先</dt>
-          <dd>Google LLC（米国）</dd>
-          <dt>Googleでの取り扱い</dt>
-          <dd>詳しくは <a href="https://developers.google.com/fonts/faq/privacy?hl=ja" target="_blank" rel="noopener">Google Fonts のプライバシーに関する説明</a> をご覧ください。</dd>
-          <dt>送信を停止する方法</dt>
-          <dd>ブラウザで fonts.googleapis.com と fonts.gstatic.com への通信をブロックすると、送信されません。その場合、文字は端末に入っているフォントで表示されます。</dd>
+          <dt>What is sent</dt>
+          <dd>When the fonts are loaded, your IP address, browser and OS information, and the URL of the page you are viewing (referrer) are sent to Google. According to Google, no cookies are used for these requests.</dd>
+          <dt>Recipient</dt>
+          <dd>Google LLC (United States)</dd>
+          <dt>How Google handles it</dt>
+          <dd>See <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts privacy information</a>.</dd>
+          <dt>How to stop it</dt>
+          <dd>Block requests to fonts.googleapis.com and fonts.gstatic.com in your browser. Text will then be shown in fonts installed on your device.</dd>
         </dl>
       </div>
 
       <!-- ===================== Meta Pixel ===================== -->
       <div class="privacy-block" id="meta">
-        <h2>Meta Pixel（広告効果の測定）</h2>
-        <p class="privacy-scope">対象ページ：各作品のページ</p>
-        <p class="privacy-state" data-meta-when="off">現在の状態：送信は開始していません（以下は開始後の内容です）</p>
-        <p class="privacy-state" data-meta-when="on" hidden>現在の状態：下記の条件で送信しています</p>
+        <h2>Meta Pixel (ad measurement)</h2>
+        <p class="privacy-scope">Applies to: individual release pages</p>
+        <p class="privacy-state" data-meta-when="off">Current status: sending has not started (the following describes what happens once it does)</p>
+        <p class="privacy-state" data-meta-when="on" hidden>Current status: sending under the conditions below</p>
 
-        <p>対象の作品ページをMeta広告（Facebook・Instagramの広告）から開き、Apple Musicなどの配信先ボタンを押したときに、その情報をMetaに送信します。当サイトでは、広告から配信先への移動を測り、広告配信を改善するために利用します。</p>
-        <p>この計測では、配信サービス内での再生、ライブラリ追加、ダウンロードの有無は取得しません。氏名、メールアドレス、電話番号も送信しません。</p>
+        <p>If you open a release page from a Meta ad (an ad on Facebook or Instagram) and press a streaming button such as Apple Music, that click is sent to Meta. We use it to measure how many people move from an ad to a streaming service, and to improve our ads.</p>
+        <p>This measurement does not collect whether you played, saved or downloaded anything inside a streaming service. Your name, email address and phone number are not sent.</p>
 
         <dl>
-          <dt>送信する条件</dt>
+          <dt>When information is sent</dt>
           <dd>
             <ul>
-              <li>Meta広告のリンクから対象ページを開いていること</li>
-              <li>ブラウザのタイムゾーンが日本であること</li>
-              <li>下記の方法で送信を停止していないこと</li>
+              <li>You opened the page from a link in a Meta ad</li>
+              <li>Your browser's time zone is Japan</li>
+              <li>You have not stopped sending with the button below</li>
             </ul>
-            この条件を満たしてページを開いた時点でMetaのプログラム（Meta Pixel）を読み込み、配信先ボタンを押した時点で1件の情報を送信します。条件を満たさない場合は、プログラムの読み込みも送信も行いません。
+            When all of these are true, Meta's program (Meta Pixel) is loaded when the page opens, and one event is sent when you press a streaming button. Otherwise the program is not loaded and nothing is sent.
           </dd>
 
-          <dt>送信される情報</dt>
+          <dt>What is sent</dt>
           <dd>
             <ul>
-              <li>作品の識別子</li>
-              <li>押した配信先の種類（Apple Music、Spotify、YouTube Music、LINE MUSIC、Amazon Music のいずれか）</li>
-              <li>イベントの識別子（同じクリックを二重に数えないための、クリックごとのランダムな値）</li>
-              <li>Meta Pixelが標準で送信する情報：ページのURL（広告のパラメータを含む）、参照元、送信時刻、Cookieによる識別子（_fbp、_fbc）、ブラウザ・端末の情報</li>
-              <li>IPアドレス（通信に伴い、Metaが取得します）</li>
+              <li>An identifier for the release</li>
+              <li>Which streaming service you pressed (Apple Music, Spotify, YouTube Music, LINE MUSIC or Amazon Music)</li>
+              <li>An event identifier (a random value per click, so the same click is not counted twice)</li>
+              <li>Information Meta Pixel sends by default: the page URL (including ad parameters), referrer, time, cookie identifiers (_fbp, _fbc), and browser and device information</li>
+              <li>Your IP address (obtained by Meta as part of the connection)</li>
             </ul>
-            <p data-meta-capi hidden>ブラウザからの送信が途中で失敗した場合に備えて、同じ内容を、当サイトの中継プログラム（Cloudflare, Inc.（米国）のサービス上で動作）を経由して、サーバーからもMetaに送信します（コンバージョンAPI）。Meta側では、ブラウザからの送信と合わせて同じクリック1件として扱われます。中継プログラムが受け取るのは、作品の識別子、配信先の種類、イベントの識別子、ページのURL、送信時刻、Cookieによる識別子（_fbp、_fbc）、ブラウザの種類、IPアドレスです。当サイトの中継プログラムはこれらを保存せず、Metaへ転送します。上記の条件を満たさない場合、下記の方法で送信を停止している場合、ブラウザがMetaのプログラムを読み込まなかった場合は、サーバーからの送信も行いません。</p>
+            <p data-meta-capi hidden>In case the browser request fails, the same information is also sent to Meta from a server (Conversions API) through this site's relay program, which runs on a service of Cloudflare, Inc. (United States). Meta treats it together with the browser request as a single click. The relay program receives the release identifier, the streaming service, the event identifier, the page URL, the time, cookie identifiers (_fbp, _fbc), the browser type and the IP address. It does not store them and forwards them to Meta. Nothing is sent from the server if the conditions above are not met, if you have stopped sending with the button below, or if your browser did not load Meta's program.</p>
           </dd>
 
-          <dt>送信先</dt>
-          <dd>Meta Platforms, Inc.（米国）</dd>
+          <dt>Recipient</dt>
+          <dd>Meta Platforms, Inc. (United States)</dd>
 
-          <dt>Metaでの利用目的</dt>
-          <dd>Metaは、広告効果の測定、広告の配信・最適化などに利用する場合があります。詳しくは <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Metaプライバシーポリシー</a> および <a href="https://www.facebook.com/privacy/policies/cookies/" target="_blank" rel="noopener">MetaのCookieポリシー</a> をご覧ください。</dd>
+          <dt>How Meta uses it</dt>
+          <dd>Meta may use it to measure ad performance and to deliver and optimize ads. See the <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Privacy Policy</a> and the <a href="https://www.facebook.com/privacy/policies/cookies/" target="_blank" rel="noopener">Meta Cookies Policy</a>.</dd>
         </dl>
 
         <div class="privacy-optout" id="meta-optout">
-          <p><strong>送信を停止する方法</strong></p>
-          <p>下のボタンを押すと、このブラウザから当サイトを通じたMetaへの送信を停止します。設定はこのブラウザに保存され、同じボタンでいつでも元に戻せます。</p>
-          <p id="metaOptStatus" role="status">現在の設定を表示するには、JavaScriptを有効にしてください。JavaScriptが無効の場合、Metaへの送信は行われません。</p>
-          <button type="button" class="btn btn-primary" id="metaOptToggle" hidden>このブラウザでMetaへの送信を停止する</button>
-          <p class="privacy-optout-note">停止しても、配信先のリンクはこれまでどおり利用できます。停止する前に送信済みの情報が削除されるわけではありません。ブラウザの保存データを消去した場合や、別のブラウザ・端末では、あらためて設定が必要です。Meta側の広告設定（Facebook・Instagramの設定画面）は、この停止ボタンとは別の機能です。</p>
+          <p><strong>How to stop it</strong></p>
+          <p>Press the button below to stop this site from sending information to Meta from this browser. The setting is saved in this browser, and you can undo it at any time with the same button.</p>
+          <p id="metaOptStatus" role="status">Enable JavaScript to see the current setting. When JavaScript is disabled, nothing is sent to Meta.</p>
+          <button type="button" class="btn btn-primary" id="metaOptToggle" hidden>Stop sending to Meta in this browser</button>
+          <p class="privacy-optout-note">The streaming links keep working after you stop sending. Information that was already sent is not deleted. If you clear your browser data, or use another browser or device, you need to set this again. The ad settings in your Facebook or Instagram account are separate from this button.</p>
         </div>
       </div>
 
       <!-- ===================== 運営者 ===================== -->
       <div class="privacy-block" id="operator">
-        <h2>運営者・お問い合わせ</h2>
+        <h2>Operator &amp; contact</h2>
         <dl>
-          <dt>運営者</dt>
+          <dt>Operator</dt>
           <dd>Honey Loop</dd>
-          <dt>お問い合わせ</dt>
-          <dd>Instagramのダイレクトメッセージ（<a href="https://www.instagram.com/honey.loop_mcl" target="_blank" rel="noopener">@honey.loop_mcl</a>）</dd>
-          <dt>最終更新日</dt>
-          <dd>2026年12月10日</dd>
+          <dt>Contact</dt>
+          <dd>Direct message on Instagram (<a href="https://www.instagram.com/honey.loop_mcl" target="_blank" rel="noopener">@honey.loop_mcl</a>)</dd>
+          <dt>Last updated</dt>
+          <dd>December 10, 2026</dd>
         </dl>
       </div>
     </div>
@@ -137,7 +137,7 @@
       <a href="https://music.apple.com/jp/artist/honey-loop/6831043658" target="_blank" rel="noopener">Apple Music</a>
       <a href="https://open.spotify.com/artist/4LEMblTXMm1xQ1sGCtHnZ8" target="_blank" rel="noopener">Spotify</a>
     </div>
-    <p class="footer-links"><a href="privacy.html">プライバシー・外部送信について</a></p>
+    <p class="footer-links"><a href="privacy.html">Privacy &amp; data sharing</a></p>
     <p class="footer-copy">&copy; <span id="year"></span> Honey Loop. All rights reserved.</p>
   </div>
 </footer>

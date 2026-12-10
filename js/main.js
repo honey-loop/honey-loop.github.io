@@ -187,7 +187,7 @@ function initCountdown() {
 
     if (diff <= 0) {
       el.style.display = "none";
-      note.textContent = "配信中です！";
+      note.textContent = "Out now!";
       clearInterval(timer);
       return;
     }
