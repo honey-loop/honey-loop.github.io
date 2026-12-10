@@ -25,7 +25,7 @@
     eventName: "StreamingServiceClick",
 
     // 実送信を許可する公開ホスト。ローカル確認やプレビューでは送らない。
-    liveHost: "sirius1264.github.io",
+    liveHost: "honey-loop.github.io",
 
     // Meta広告のリンクに固定で付けているパラメータ。すべて一致したときだけ広告経由とみなす。
     adParams: { utm_source: "meta", utm_medium: "paid_social" },

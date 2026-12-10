@@ -3,7 +3,7 @@
 静的なアーティストサイト。`index.html`(トップ) / `music.html`(全作品一覧) / `music/*.html`(作品ごとのページ) /
 `css/style.css` / `js/main.js` で動作します。海外向けのアーティストなので、サイトの表示はすべて英語です。仕組みは Sirius Official Site と同じで、デザインだけが別です。
 
-公開URL: https://sirius1264.github.io/honey-loop-official-site/
+公開URL: https://honey-loop.github.io/
 
 ## サイト構成
 

@@ -50,7 +50,7 @@ GA_MEASUREMENT_ID = ""  # Google アナリティクスの測定ID(例: "G-XXXXXX
 METRICOOL_HASH = ""  # Metricool のトラッキング用ハッシュ
 
 # 公開サイトのURL(末尾に / を付ける)。SNSで共有したときの画像の絶対URLに使う。
-SITE_URL = "https://sirius1264.github.io/honey-loop-official-site/"
+SITE_URL = "https://honey-loop.github.io/"
 
 ANALYTICS_START = "<!-- ANALYTICS:START"
 ANALYTICS_END = "<!-- ANALYTICS:END -->"
