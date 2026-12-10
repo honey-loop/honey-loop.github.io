@@ -1,0 +1,75 @@
+[
+  {
+    "title": "HONEY TAPES 03",
+    "releaseDate": "2026-12-06",
+    "linkUrl": "https://linkco.re/e19e50GT?lang=ja",
+    "jacket": "images/jackets/e19e50GT.png",
+    "songs": [
+      "First Page",
+      "Little by Little",
+      "One More Track",
+      "Scenic Route",
+      "You Still Make Me Laugh"
+    ],
+    "serviceLinks": {
+      "appleMusic": "https://www.tunecore.co.jp/to/apple_music/2086758",
+      "spotify": "https://www.tunecore.co.jp/to/spotify/2086758",
+      "lineMusic": "https://www.tunecore.co.jp/to/line/2086758",
+      "amazonMusic": "https://www.tunecore.co.jp/to/amazon_music_unlimited/2086758"
+    }
+  },
+  {
+    "title": "Only Me (feat. Honey Loop)",
+    "releaseDate": "2026-11-25",
+    "linkUrl": "https://linkco.re/Gz4vXMcy?lang=ja",
+    "jacket": "images/jackets/Gz4vXMcy.png",
+    "artist": "Sirius",
+    "serviceLinks": {
+      "appleMusic": "https://www.tunecore.co.jp/to/apple_music/2050076",
+      "spotify": "https://www.tunecore.co.jp/to/spotify/2050076",
+      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2050076",
+      "lineMusic": "https://www.tunecore.co.jp/to/line/2050076",
+      "amazonMusic": "https://www.tunecore.co.jp/to/amazon_music_unlimited/2050076"
+    }
+  },
+  {
+    "title": "HONEY TAPES 02",
+    "releaseDate": "2026-11-11",
+    "linkUrl": "https://linkco.re/Fqq18TtX?lang=ja",
+    "jacket": "images/jackets/Fqq18TtX.png",
+    "songs": [
+      "Side A",
+      "Wo Left Feet",
+      "Good News",
+      "Just Because",
+      "Photo Strip"
+    ],
+    "serviceLinks": {
+      "appleMusic": "https://www.tunecore.co.jp/to/apple_music/2050285",
+      "spotify": "https://www.tunecore.co.jp/to/spotify/2050285",
+      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2050285",
+      "lineMusic": "https://www.tunecore.co.jp/to/line/2050285",
+      "amazonMusic": "https://www.tunecore.co.jp/to/amazon_music_unlimited/2050285"
+    }
+  },
+  {
+    "title": "HONEY TAPES 01",
+    "releaseDate": "2026-11-06",
+    "linkUrl": "https://linkco.re/cXV6m3PQ?lang=ja",
+    "jacket": "images/jackets/cXV6m3PQ.png",
+    "songs": [
+      "STAR",
+      "Almost Yours",
+      "Leave It Here",
+      "Quiet Company",
+      "The Blue One You Leave"
+    ],
+    "serviceLinks": {
+      "appleMusic": "https://www.tunecore.co.jp/to/apple_music/2044137",
+      "spotify": "https://www.tunecore.co.jp/to/spotify/2044137",
+      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2044137",
+      "lineMusic": "https://www.tunecore.co.jp/to/line/2044137",
+      "amazonMusic": "https://www.tunecore.co.jp/to/amazon_music_unlimited/2044137"
+    }
+  }
+]
