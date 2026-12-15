@@ -10,7 +10,10 @@
       "Feels Like Home",
       "Let It Rain",
       "Next Song"
-    ]
+    ],
+    "serviceLinks": {
+      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2104776"
+    }
   },
   {
     "title": "HONEY TAPES 03",
