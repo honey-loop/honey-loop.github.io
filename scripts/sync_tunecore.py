@@ -46,7 +46,7 @@ JST = timezone(timedelta(hours=9))
 # アクセス解析のタグ。値を入れて `python scripts/sync_tunecore.py --regenerate` を実行すると、
 # 全ページ(index.html / music.html / privacy.html / 曲ごとのページ)の <head> に出力される。
 # 空文字の間は、そのタグを出力しない。値を入れたら privacy.html の説明も追加すること。
-GA_MEASUREMENT_ID = ""  # Google アナリティクスの測定ID(例: "G-XXXXXXXXXX")
+GA_MEASUREMENT_ID = "G-77H4PXJ6FQ"  # Google アナリティクスの測定ID(例: "G-XXXXXXXXXX")
 METRICOOL_HASH = ""  # Metricool のトラッキング用ハッシュ
 
 # 公開サイトのURL(末尾に / を付ける)。SNSで共有したときの画像の絶対URLに使う。

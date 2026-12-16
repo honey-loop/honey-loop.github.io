@@ -24,7 +24,7 @@
 
 ## アクセス解析(Google アナリティクス・Metricool)
 
-まだ設定していません。設定するときは `scripts/sync_tunecore.py` の `GA_MEASUREMENT_ID` / `METRICOOL_HASH` に値を入れて
+Google アナリティクスは設定済み(測定ID `G-77H4PXJ6FQ`)、Metricool は未設定です。設定・変更するときは `scripts/sync_tunecore.py` の `GA_MEASUREMENT_ID` / `METRICOOL_HASH` に値を入れて
 `python scripts/sync_tunecore.py --regenerate` を実行すると、全ページの `<head>` にタグが入ります。
 あわせて `privacy.html` に、そのサービスの説明(送信する情報・送信先・停止方法)と最終更新日を追記してください。
 

@@ -12,7 +12,11 @@
       "Next Song"
     ],
     "serviceLinks": {
-      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2104776"
+      "appleMusic": "https://www.tunecore.co.jp/to/apple_music/2104776",
+      "spotify": "https://www.tunecore.co.jp/to/spotify/2104776",
+      "youtubeMusic": "https://www.tunecore.co.jp/to/youtube_music_key/2104776",
+      "lineMusic": "https://www.tunecore.co.jp/to/line/2104776",
+      "amazonMusic": "https://www.tunecore.co.jp/to/amazon_music_unlimited/2104776"
     }
   },
   {
